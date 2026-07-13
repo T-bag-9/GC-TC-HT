@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Learning Web for Git, Terminal, and HTML</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="container">
+        <p class="eyebrow">Interactive study guide</p>
+        <h1>Learn Git, Terminal Admin Commands, and HTML Tags</h1>
+        <p class="hero-copy">
+          Use this quick reference to review essential commands and markup for everyday development tasks.
+        </p>
+        <div class="filter-bar" role="toolbar" aria-label="Category filter">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="git">Git</button>
+          <button class="filter-btn" data-filter="terminal">Terminal</button>
+          <button class="filter-btn" data-filter="html">HTML</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card-grid" aria-label="Learning cards">
+        <article class="card" data-category="git">
+          <h2>Git Basics</h2>
+          <ul>
+            <li><code>git init</code> start a new repository</li>
+            <li><code>git clone</code> copy an existing repository</li>
+            <li><code>git add .</code> stage all changes</li>
+            <li><code>git commit -m "msg"</code> save a snapshot</li>
+            <li><code>git push</code> upload local commits</li>
+          </ul>
+        </article>
+
+        <article class="card" data-category="git">
+          <h2>Git Branching</h2>
+          <ul>
+            <li><code>git branch</code> list branches</li>
+            <li><code>git checkout -b feature</code> create and switch</li>
+            <li><code>git merge feature</code> combine branches</li>
+            <li><code>git status</code> see current state</li>
+            <li><code>git log</code> review commit history</li>
+          </ul>
+        </article>
+
+        <article class="card" data-category="terminal">
+          <h2>Windows Terminal Admin</h2>
+          <ul>
+            <li><code>dir</code> list folder contents</li>
+            <li><code>mkdir</code> create a directory</li>
+            <li><code>copy</code> copy files</li>
+            <li><code>del</code> delete files</li>
+            <li><code>ipconfig</code> show network details</li>
+          </ul>
+        </article>
+
+        <article class="card" data-category="terminal">
+          <h2>Network & Process Tasks</h2>
+          <ul>
+            <li><code>ping</code> test connectivity</li>
+            <li><code>netstat</code> view active connections</li>
+            <li><code>tasklist</code> list running processes</li>
+            <li><code>taskkill /PID</code> stop a process</li>
+            <li><code>shutdown /r</code> restart the computer</li>
+          </ul>
+        </article>
+
+        <article class="card" data-category="html">
+          <h2>HTML Structure</h2>
+          <ul>
+            <li><code>&lt;h1&gt;</code> main heading</li>
+            <li><code>&lt;p&gt;</code> paragraph text</li>
+            <li><code>&lt;a href=""&gt;</code> link to another page</li>
+            <li><code>&lt;img src="" alt=""&gt;</code> embed an image</li>
+            <li><code>&lt;div&gt;</code> group content</li>
+          </ul>
+        </article>
+
+        <article class="card" data-category="html">
+          <h2>HTML Lists & Forms</h2>
+          <ul>
+            <li><code>&lt;ul&gt;</code> unordered list</li>
+            <li><code>&lt;ol&gt;</code> ordered list</li>
+            <li><code>&lt;table&gt;</code> display tabular data</li>
+            <li><code>&lt;form&gt;</code> collect user input</li>
+            <li><code>&lt;button&gt;</code> interactive button</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="study-tips">
+        <h2>Study Tips</h2>
+        <p>Practice one command or tag at a time. Try writing a mini project that uses Git for version control and HTML for structure.</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
